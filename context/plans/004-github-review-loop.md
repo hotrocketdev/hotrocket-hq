@@ -6,7 +6,7 @@ HQ reads the project's PRs from GitHub through your `gh` login (read-only), matc
 ### Decisions
 - **Polling:** one GraphQL query every ~20s, plus a refresh when an agent reports a PR (`set_my_status in-review`) or finishes a turn.
 - **PR → task:** `[TASK-ID]` in the title, otherwise a task id in the branch name. **PR → agent:** the task's owner, otherwise the branch prefix (`alice/…`).
-- **Bot review state** (Codex, Greptile, Copilot): reviewing = the bot's status/check is pending; changes requested = unresolved, non-outdated threads started by the bot; passed = the bot's check succeeded with none of its threads unresolved; rate limited / skipped = a warning, not passed.
+- **Bot review state** (Greptile, Copilot): reviewing = the bot's status/check is pending; changes requested = unresolved, non-outdated threads started by the bot; passed = the bot's check succeeded with none of its threads unresolved; rate limited / skipped = a warning, not passed.
 - **Human review:** GitHub's review decision, or the latest approving / changes-requested review.
 - **Automations:** changes requested → the author is told to fix the comments; passed → the lead is told it's ready to merge; merged → the task is done and the lead is told; merge conflict → the author is told to rebase.
 - **Read-only:** "Open on GitHub" link; if the workflow says the lead merges, the lead runs `gh pr merge` itself.

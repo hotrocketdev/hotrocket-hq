@@ -17,7 +17,7 @@ Agents run **Claude Code** or **Codex**. Everything runs on your machine.
 - **A real team, not one chat.** The lead splits the work into small tasks (one task, one branch, one PR) and assigns them. Agents message each other through HQ.
 - **Safe by default.** Each agent works in its own Docker Sandbox, a small VM that can't touch the rest of your computer. Websites are blocked until you allow them.
 - **You stay in charge.** Anything an agent needs from you (a decision, an API key, a blocked website) shows up in **Action items**. HQ never merges for you.
-- **Your workflow.** Pull requests on GitHub, reviewed by Codex, Greptile, Copilot or you.
+- **Your workflow.** Pull requests on GitHub, reviewed by Greptile, Copilot or you.
 - **Your account or your key.** Agents run on the subscription you're signed into (Claude, ChatGPT) — or point one agent at an API key or another provider, including DeepSeek, in Settings → Team → Credentials.
 - **Knows your stack.** Pick your tools (Next.js, Clerk, Stripe, Supabase…) and agents get their official agent skills and docs access.
 
