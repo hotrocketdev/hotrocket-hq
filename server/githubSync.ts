@@ -28,7 +28,7 @@ const MIN_POLL_MS = 20_000; // never more often than this (nudges included)
 const MAX_POLL_MS = 5 * 60_000;
 const HQ_BUDGET = 1200; // GraphQL points per hour HQ may use; the rest of the 5,000 is left for the agents' gh commands
 const LOW_REMAINING = 800; // below this, poll at most every 2 minutes
-const label = { coderabbit: "CodeRabbit", greptile: "Greptile", copilot: "Copilot", human: "The reviewer", custom: "The review check" } as const;
+const label = { greptile: "Greptile", copilot: "Copilot", human: "The reviewer", custom: "The review check" } as const;
 
 export class GitHubSync {
   private prev = new Map<number, PullRequest>();

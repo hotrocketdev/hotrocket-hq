@@ -111,7 +111,6 @@ export async function fetchPrs(repo: string): Promise<{ open: GhPr[]; merged: Gh
 
 /** Each review tool's bot logins and status/check name. */
 const BOTS: Record<Exclude<ReviewTool, "human" | "custom">, { logins: string[]; check: RegExp; label: string }> = {
-  coderabbit: { logins: ["coderabbitai", "coderabbitai[bot]"], check: /coderabbit/i, label: "CodeRabbit" },
   greptile: { logins: ["greptile-apps", "greptile-apps[bot]"], check: /greptile/i, label: "Greptile" },
   copilot: { logins: ["copilot-pull-request-reviewer", "copilot-pull-request-reviewer[bot]", "Copilot"], check: /copilot/i, label: "Copilot" },
 };

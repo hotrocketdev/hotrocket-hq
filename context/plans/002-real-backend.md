@@ -56,7 +56,7 @@ A local HQ server that replaces the mock data source. You run `npx hotrocket-hq`
 - **Done when:** the lead assigns a task and Bob starts it without you relaying anything, and a message from Bob reaches Alice.
 
 **Phase C: GitHub and the review loop**
-12. `gh api` poller: match PRs to tasks by the `[TASK-ID]` in the title, and read review state per tool (CodeRabbit/Greptile/Copilot bot reviews and checks, or human approvals).
+12. `gh api` poller: match PRs to tasks by the `[TASK-ID]` in the title, and read review state per tool (Greptile/Copilot bot reviews and checks, or human approvals).
 13. Automations: on "changes requested", tell the author to fix the comments; on merge, mark the task done.
 - **Done when:** a real PR moves across the belt, through the gate and on to merge.
 

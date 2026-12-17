@@ -63,6 +63,6 @@ export const RABBIT_BLINK = [
 ];
 export const RABBIT_PAL = { k: C.ink, O: C.rabbit, P: C.pink, p: "#ff5c86", W: C.white };
 
-/** A small scanner eye used for review tools other than CodeRabbit. */
+/** A small scanner eye used for review tools. */
 export const SCANNER = ["..kkkkk..", ".kMMMMMk.", "kMWWWWWMk", "kMWkkkWMk", "kMWWWWWMk", ".kMMMMMk.", "..kkkkk..", "....k....", "...kkk..."];
 export const SCANNER_PAL = { k: C.ink, M: C.metal, W: C.white };

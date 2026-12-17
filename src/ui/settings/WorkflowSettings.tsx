@@ -4,7 +4,6 @@ import { Field, SectionTitle } from "../kit";
 import { CommitInput, Toggle } from "./controls";
 
 const REVIEW_HINT: Record<ReviewTool, string> = {
-  coderabbit: "Reads CodeRabbit's check and comments on each PR.",
   greptile: "Reads Greptile's review status and comments.",
   copilot: "Reads GitHub Copilot code review results.",
   human: "A person reviews. HQ waits for an approving GitHub review.",

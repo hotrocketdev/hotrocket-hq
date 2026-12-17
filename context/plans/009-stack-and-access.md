@@ -8,7 +8,7 @@ Plus **access requests**: when an agent's sandbox blocks a domain, the agent ask
 ### Why
 - Sandboxes (balanced policy) allow AI services, package registries and GitHub, but not most docs sites or third-party APIs. Agents then guess from memory or fail quietly.
 - Most tools ship agent skills (and some an MCP server), but agents only use them if they're installed and the agent knows the project uses that tool.
-- The picker stays neutral: several options per category, like the review tools (CodeRabbit, Greptile, Copilot, Human), plus "Other".
+- The picker stays neutral: several options per category, like the review tools (Greptile, Copilot, Human), plus "Other".
 
 ### Decisions
 - **All optional.** No stack chosen → no ROLE.md section, no skills, no domains. Nothing is forced in the welcome either (an optional step with "Skip").

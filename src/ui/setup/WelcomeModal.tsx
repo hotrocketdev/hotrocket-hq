@@ -21,7 +21,7 @@ export function WelcomeModal() {
   const [projectName, setProjectName] = useState(snap?.config.project.name ?? "");
   const [lead, setLead] = useState<{ name: string; cli: AgentCli }>({ name: LEAD_NAME, cli: "claude" });
   const [workers, setWorkers] = useState<WorkerDraft[]>([{ name: WORKER_NAMES[0], role: "Developer", cli: "claude" }]);
-  // Defaults come from what HQ detected in the repo (e.g. a CodeRabbit config).
+  // Defaults come from what HQ detected in the repo (e.g. detected review setup).
   const [reviewEnabled, setReviewEnabled] = useState(snap?.config.workflow.review.enabled ?? true);
   const [reviewTool, setReviewTool] = useState<ReviewTool>(snap?.config.workflow.review.tool ?? "human");
   const [sending, setSending] = useState(false);

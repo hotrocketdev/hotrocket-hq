@@ -300,7 +300,7 @@ export function makeCommands(hub: Hub, sessions: Sessions, planner: Planner, inb
       const cfg = hub.snap.config;
       if (typeof input.projectName === "string" && input.projectName.trim()) cfg.project.name = str(input.projectName, 80).trim();
       cfg.team = [lead, ...workers];
-      const tools: ReviewTool[] = ["coderabbit", "greptile", "copilot", "human", "custom"];
+      const tools: ReviewTool[] = ["greptile", "copilot", "human", "custom"];
       if (tools.includes(input.reviewTool as ReviewTool)) cfg.workflow.review.tool = input.reviewTool as ReviewTool;
       if (typeof input.reviewEnabled === "boolean") cfg.workflow.review.enabled = input.reviewEnabled;
       const stack = cleanStack(input.stack);

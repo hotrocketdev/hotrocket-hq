@@ -51,7 +51,7 @@ HQ reads your PRs, checks and review comments with your `gh` login, about every 
 
 **HQ never merges.** You merge on GitHub.
 
-Pick the review tool in Settings → Workflow: CodeRabbit, Greptile, Copilot, you, or your own.
+Pick the review tool in Settings → Workflow: Greptile, Copilot, you, or your own.
 
 ## Sandboxes and network access
 
