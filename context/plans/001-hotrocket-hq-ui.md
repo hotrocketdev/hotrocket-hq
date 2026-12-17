@@ -7,7 +7,7 @@ A local web app that shows a configurable team of AI coding agents working in a 
 - **Team:** 1 lead plus any number of agents with roles you name yourself. Each agent has a role name, model, skills, `ROLE.md` text and sandbox settings.
 - **Lead:** the only role HQ treats specially. It plans and assigns work through the team MCP and writes no code.
 - **Board:** a kanban board within the one project. A project has several boards (for example per phase or per area), each task belongs to exactly one board, and the lead can create boards. Boards replace the spec's "phases".
-- **Workflow:** the fixed stages Build → Review → Merge → Deploy. Each stage can be switched off and given a tool (Review: CodeRabbit, Greptile, Copilot, Human, or a custom command; Deploy: InstaCloud, Vercel, custom, or none). HQ only reads what each stage reports.
+- **Workflow:** the fixed stages Build → Review → Merge → Deploy. Each stage can be switched off and given a tool (Review: Codex, Greptile, Copilot, Human, or a custom command; Deploy: InstaCloud, Vercel, custom, or none). HQ only reads what each stage reports.
 - **Sandbox settings:** per agent, the policy level (Open / Balanced / Locked Down), allowed and blocked domains, proxy and secrets. HQ shows secret **names only**; the values stay in Docker's store. HQ always adds the rule that lets the sandbox reach HQ itself.
 - **Team MCP:** the MCP server HQ hosts. It carries agent-to-agent messages and the lead's commands (`list_workers`, `get_status`, `assign_task`, `send_message`). Every agent's traffic passes through HQ.
 

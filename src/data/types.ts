@@ -73,7 +73,7 @@ export interface NewMcpServer {
   apiKey?: string;
 }
 
-export type ReviewTool = "coderabbit" | "greptile" | "copilot" | "human" | "custom";
+export type ReviewTool = "greptile" | "copilot" | "human" | "custom";
 export type DeployTool = "instacloud" | "vercel" | "custom";
 
 export interface WorkflowConfig {
@@ -177,7 +177,7 @@ export interface PullRequest {
   branch?: string;
   closed?: boolean; // closed without merging — hidden from the board
   conflict?: boolean; // has merge conflicts with the base branch
-  reviewNote?: string | null; // e.g. "CodeRabbit: review rate limited"
+  reviewNote?: string | null; // e.g. "Codex: review rate limited"
 }
 
 export type EnvironmentStatus = "live" | "deploying" | "sleeping";

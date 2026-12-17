@@ -235,7 +235,6 @@ export function selectTeam(snap: OfficeSnapshot | null): AgentView[] {
 }
 
 export const reviewToolLabel = {
-  coderabbit: "CodeRabbit",
   greptile: "Greptile",
   copilot: "Copilot",
   human: "Human review",

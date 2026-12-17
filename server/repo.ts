@@ -9,7 +9,6 @@ export interface RepoInfo {
   name: string;
   originUrl: string | null;
   github: string | null; // "owner/name" when origin is GitHub
-  hasCodeRabbit: boolean;
   hasInsta: boolean;
 }
 
@@ -25,7 +24,6 @@ export async function detectRepo(start: string): Promise<RepoInfo> {
     name: basename(root),
     originUrl,
     github: m ? m[1] : null,
-    hasCodeRabbit: existsSync(join(root, ".coderabbit.yaml")) || existsSync(join(root, ".coderabbit.yml")),
     hasInsta: existsSync(join(root, ".insta")),
   };
 }

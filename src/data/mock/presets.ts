@@ -73,7 +73,7 @@ const askwell: Preset = {
       agent("jim", "Jim", "Developer", "#ffd23a"),
     ],
     workflow: {
-      review: { enabled: true, tool: "coderabbit", command: "" },
+      review: { enabled: true, tool: "human", command: "" },
       merge: { by: "human" },
       deploy: { enabled: true, tool: "instacloud", command: "", perAgentEnvironments: true },
     },

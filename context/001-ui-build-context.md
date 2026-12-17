@@ -21,7 +21,7 @@ HotRocket HQ is a local web app: a 2D pixel-art office where a person runs a tea
 | Board            | A kanban board. One project has many boards (per phase or per area). Each task is on exactly one board |
 | Task             | One unit of work. One owner, one branch, one PR                                                      |
 | Workflow         | Fixed stages Build → Review → Merge → Deploy. Each stage can be off and has a tool                   |
-| Review gate      | The Review stage in the office. Tool is configurable (CodeRabbit, Greptile, Copilot, Human, custom)  |
+| Review gate      | The Review stage in the office. Tool is configurable (Codex, Greptile, Copilot, Human, custom)  |
 | Environment      | A deployed copy of the project: `main` plus optionally one per agent                                 |
 | Sandbox settings | Per agent: policy level, allowed/blocked domains, proxy, secret names                                |
 | Team MCP         | The MCP server HQ hosts. Agent ↔ agent messages and lead commands all pass through HQ                |
@@ -111,7 +111,7 @@ interface AgentConfig {
   skills: string[]; roleMd: string; sandbox: SandboxSettings;
 }
 
-type ReviewTool = "coderabbit" | "greptile" | "copilot" | "human" | "custom";
+type ReviewTool = "codex" | "greptile" | "copilot" | "human" | "custom";
 type DeployTool = "instacloud" | "vercel" | "custom";
 interface WorkflowConfig {
   review: { enabled: boolean; tool: ReviewTool; command: string };

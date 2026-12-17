@@ -59,7 +59,7 @@ function defaultConfig(repo: RepoInfo, port: number): HqConfig {
     project: { id: slugify(repo.name), name: repo.name, repo: repo.github ?? repo.name, path: repo.root, hqPort: port },
     team: [newAgent(slugify(LEAD_NAME), LEAD_NAME, "Lead", "#ff77a8", true), newAgent(slugify(WORKER_NAMES[0]), WORKER_NAMES[0], "Developer", "#29adff", false)],
     workflow: {
-      review: { enabled: true, tool: repo.hasCodeRabbit ? "coderabbit" : "human", command: "" },
+      review: { enabled: true, tool: "human", command: "" },
       merge: { by: "human" },
       deploy: { enabled: repo.hasInsta, tool: "instacloud", command: "", perAgentEnvironments: repo.hasInsta },
     },
@@ -87,6 +87,8 @@ export function loadConfig(repo: RepoInfo, port: number): { config: HqConfig; is
     // Slugified again in case the file was edited by hand: it ends up in paths and sandbox names.
     found.project.id = slugify(found.project.id ?? found.project.name);
     found.project.path = repo.root;
+    // CodeRabbit is no longer a review tool: an old saved choice falls back to a person.
+    if ((found.workflow?.review?.tool as string) === "coderabbit") found.workflow.review.tool = "human";
     return { config: found, isNew: false };
   }
   return { config: defaultConfig(repo, port), isNew: true };
